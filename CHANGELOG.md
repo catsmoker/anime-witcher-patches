@@ -1,3 +1,25 @@
+## Unreleased
+
+### 🐛 Bug Fixes
+
+* fix manga chapter loading: replace the external AW Player launch with the in-app `MangaReader`
+  (chapter pages in a full-screen WebView) and force the `isAwPlayerInstalled` gate so the
+  "install AW Player" dialog is never shown; removes the previous smali hook that produced a
+  `VerifyError` on the manga path
+* route every AW Player `startActivity` call (chapters, Home recents, View More) through the
+  same redirect, so no manga entry point shows the install prompt
+
+* hide the Google sign-in card and point the welcome screen at email/guest: a re-signed APK can
+  never obtain Google credentials (the Firebase project rejects any unregistered certificate
+  hash), so the button previously failed silently
+
+### ✨ New Features
+
+* Start.io banner patch, disable-original-ads consolidation, AMOLED default, eight selectable
+  patches (seven enabled by default, Android TV off)
+* Start.io banner now runs in production mode with app ID `211563172` (test ads off,
+  demo ID removed)
+
 ## [1.3.0](https://github.com/catsmoker/anime-witcher-patches/compare/v1.2.0...v1.3.0) (2026-11-06)
 
 ### 🐛 Bug Fixes
