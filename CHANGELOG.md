@@ -1,5 +1,15 @@
 ## Unreleased
 
+## [1.5.1](https://github.com/catsmoker/anime-witcher-patches/compare/v1.5.0...v1.5.1) (2026-12-05)
+
+### 🐛 Bug Fixes
+
+* ship the patch bundle the way the Gradle build does: add `classes.dex` and the full
+  manifest (name, description, timestamp, source, author, licence, patcher version) to
+  `patches-1.5.1.mpp`. v1.5.0 carried only `.class` files, which some Morphe clients cannot
+  load.
+* keep the app target at 1.5.0 in `patches-list.json`
+
 ## [1.5.0](https://github.com/catsmoker/anime-witcher-patches/compare/v1.3.0...v1.5.0) (2026-12-05)
 
 Eight selectable patches targeting Anime Witcher 1.5.0 (seven enabled by default).
