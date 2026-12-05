@@ -1,5 +1,9 @@
 ## Unreleased
 
+## [1.5.0](https://github.com/catsmoker/anime-witcher-patches/compare/v1.3.0...v1.5.0) (2026-12-05)
+
+Eight selectable patches targeting Anime Witcher 1.5.0 (seven enabled by default).
+
 ### 🐛 Bug Fixes
 
 * fix manga chapter loading: replace the external AW Player launch with the in-app `MangaReader`
@@ -19,6 +23,9 @@
   patches (seven enabled by default, Android TV off)
 * Start.io banner now runs in production mode with app ID `211563172` (test ads off,
   demo ID removed)
+* `patches-bundle.json` and `patches-list.json` published as v1.5.0; release
+  [v1.5.0](https://github.com/catsmoker/anime-witcher-patches/releases/tag/v1.5.0) carries
+  `patches-1.5.0.mpp`
 
 ## [1.3.0](https://github.com/catsmoker/anime-witcher-patches/compare/v1.2.0...v1.3.0) (2026-11-06)
 
