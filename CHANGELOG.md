@@ -1,5 +1,13 @@
 ## Unreleased
 
+## [1.5.2](https://github.com/catsmoker/anime-witcher-patches/compare/v1.5.1...v1.5.2) (2026-12-05)
+
+### 🐛 Bug Fixes
+
+* Android TV: stop swallowing D-pad LEFT/RIGHT/UP in the top bar. On the TV emulator focus
+  was stuck on the first top-bar button because every arrow press was consumed by the
+  redirect; only DPAD_DOWN now pulls focus towards the content
+
 ## [1.5.1](https://github.com/catsmoker/anime-witcher-patches/compare/v1.5.0...v1.5.1) (2026-12-05)
 
 ### 🐛 Bug Fixes

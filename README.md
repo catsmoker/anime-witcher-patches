@@ -90,7 +90,7 @@ Start.io also requires an `app-ads.txt` file on the developer website, published
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.5.1](https://github.com/catsmoker/anime-witcher-patches/releases/tag/v1.5.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;8 patches total
+> **[v1.5.2](https://github.com/catsmoker/anime-witcher-patches/releases/tag/v1.5.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;8 patches total
 <details open>
 <summary>📦 Anime Witcher&nbsp;&nbsp;•&nbsp;&nbsp;8 patches</summary>
 <br>
