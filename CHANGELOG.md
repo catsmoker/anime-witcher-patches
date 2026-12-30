@@ -1,3 +1,9 @@
+## [1.5.5](https://github.com/catsmoker/anime-witcher-patches/compare/v1.5.4...v1.5.5) (2026-12-30)
+
+### 🐛 Bug Fixes
+
+* Start.io banner works with rebranding; use addInstructions ([15af3bc](https://github.com/catsmoker/anime-witcher-patches/commit/15af3bc5795d4e7227bf212c649592c888efa323))
+
 ## [1.5.4](https://github.com/catsmoker/anime-witcher-patches/compare/v1.5.3...v1.5.4) (2026-12-30)
 
 ### 🐛 Bug Fixes
