@@ -1,76 +1,14 @@
 # Anime Witcher Morphe Patches
 
-Patches for **Anime Witcher** (`com.anime.witcher`) **v1.5.2**. Use a bundle that lists
-v1.5.2 as supported, or build from source.
+## ❓ About
 
-> **Note:** Google sign-in cannot work in a re-signed build. The app's Firebase project only
-> accepts ID tokens for the publisher's own signing certificate (the auth endpoint answers
-> `INVALID_CERT_HASH` for any other signature, and the Credential Manager returns
-> `DEVELOPER_ERROR`). Email/password sign-in and guest mode are unaffected. To restore Google
-> sign-in the signing certificate SHA-1 must be added to that Firebase project's Google provider
-> as an Android client for `app.catsmoker.anime.witcher` (see below).
+Patches for **Anime Witcher** (`com.anime.witcher`) **1.5.2**.
 
-## How to use
+Google sign-in does not work in patched builds because the app is re-signed; use email/password or guest mode.
+
+### How to use these patches
 
 Click here to add these patches to Morphe: https://morphe.software/add-source?github=catsmoker/anime-witcher-patches
-
-Or build locally (JDK 21, Android SDK, and a GitHub PAT with `read:packages` exported as
-`GITHUB_TOKEN`/`GITHUB_ACTOR` for the Morphe Maven registry):
-
-```
-./gradlew buildAndroid
-```
-
-The `.mpp` file will be in `patches/build/libs/patches-*.mpp`. Apply it to the stock
-Anime Witcher 1.5.2 APK using [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop).
-
-## Patches and defaults (Anime Witcher 1.5.2)
-
-| Patch | Default | What it does |
-|---|---|---|
-| AMOLED black theme | On | Pure black dark theme backgrounds (window, toolbars, cards, dialogs) for OLED/AMOLED screens; light appearance unchanged. |
-| Android TV support and D-pad navigation | Off | Manifest TV/Fire TV declarations, leanback launcher entry, focusable content rows and D-pad focus handling. |
-| Disable original ads | On | Stops the stock ad loaders and AppLovin initialization. Leaves the optional home banner alone. |
-| Disable VPN detection and alerts | On | Removes VPN/DNS detection and the VPN alert dialogs. |
-| Play with external player | On | Episodes open in a system player chooser (VLC, MX Player, …); manga chapters open in a built-in reader. |
-| Rebranding | On | Renames the app to *Anime Witcher +*, changes the package id to `app.catsmoker.anime.witcher`, badges the icon with a red +, updates Telegram links and the About credit. |
-| Remove startup popup | On | Removes the update/changelog and appearance popups shown at startup. |
-| Home banner ads | On | Adds a banner below the phone Home screen. Never shown during playback. |
-
-Simple Mode uses the defaults. In Expert Mode:
-
-- deselect **Home banner ads** to exclude the banner extension without
-  re-enabling the stock ads;
-- **Rebranding** exposes three options: *Telegram handle* (default `CATSM0KER`),
-  *About credit* (default `Patched by Catsmoker`) and *Keep Google sign-in button*
-  (default off — see below).
-
-Manga chapters open in a built-in reader (chapter pages in a full-screen WebView)
-instead of prompting for the external **AW Player** app, so the "install AW Player"
-dialog no longer appears. Episodes still open in a system player chooser.
-
-Packaging note: the TV runtime (`extensions/extension.mpe`) and the banner runtime
-live in separate extension DEX files, so deselecting a patch leaves its code out of the
-patched APK.
-
-## Google sign-in
-
-Rebranding changes the package id and the APK is signed with a new key. Google / Firebase only
-issues tokens to a certificate registered in the app's Firebase project, so the stock flow fails
-with `INVALID_CERT_HASH` (web flow) or `DEVELOPER_ERROR` (Credential Manager). Neither path can
-be fixed from inside the APK.
-
-In this build the Google card is hidden: the sign-in screen shows "Patched by Catsmoker" under
-the logo, plus a short hint pointing at email sign-in or guest mode instead of failing silently.
-To re-enable Google sign-in, register the build's signing certificate in the Firebase project
-(Authentication → Sign-in method → Google → Web SDK configuration / Android app), or build with
-the *Keep Google sign-in button* option:
-
-- package name: `app.catsmoker.anime.witcher`
-- SHA-1 of the key used to sign the patched APK (for the local test key:
-  `75:27:11:5B:FA:F6:8E:96:0F:D9:E7:4A:0C:6E:93:82:61:8E:1A:84`)
-
-Without project access, use email/password or guest mode.
 
 ## 🩹 Patches list
 
@@ -100,10 +38,14 @@ Without project access, use email/password or guest mode.
 
 <!-- PATCHES_END -->
 
-> This section is generated from `patches-list.json` by
-> `.github/scripts/generate_patches_readme.py` during a release; edit the patch sources, not
-> this block.
+### 🛠️ Building locally
 
-## License
+- Run `./gradlew buildAndroid`
+- The built patches .mpp file is found in `patches/build/libs/patches-*.mpp`
+- Patch the mpp file using [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop) like any other patch bundle.
+
+See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation) for more information.
+
+## 📜 License
 
 GPLv3
