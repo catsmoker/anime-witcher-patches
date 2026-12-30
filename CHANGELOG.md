@@ -1,3 +1,9 @@
+## [1.5.4](https://github.com/catsmoker/anime-witcher-patches/compare/v1.5.3...v1.5.4) (2026-12-30)
+
+### 🐛 Bug Fixes
+
+* Start.io transitive deps and robust banner slot ([717b35a](https://github.com/catsmoker/anime-witcher-patches/commit/717b35a58336d84bc18f0957fd5a7e3e8d44750a))
+
 ## [1.5.3](https://github.com/catsmoker/anime-witcher-patches/compare/v1.5.2...v1.5.3) (2026-12-30)
 
 ### 🐛 Bug Fixes
