@@ -34,7 +34,8 @@ public final class HomeBanner implements Application.ActivityLifecycleCallbacks 
     private static final String APP_ID = "211563172";
     private static final int WIDTH_DP = 320;
     private static final int HEIGHT_DP = 50;
-    private static final String HOME_ACTIVITY = "com.anime.witcher.HomeActivity";
+    // Rebranding changes the package to app.catsmoker.anime.witcher; match by simple name.
+    private static final String HOME_ACTIVITY_SIMPLE = "HomeActivity";
 
     private final Handler main = new Handler(Looper.getMainLooper());
     private final ConnectivityManager connectivity;
@@ -64,7 +65,7 @@ public final class HomeBanner implements Application.ActivityLifecycleCallbacks 
 
     @Override
     public void onActivityResumed(Activity activity) {
-        if (!HOME_ACTIVITY.equals(activity.getClass().getName()) || home == activity) {
+        if (!HOME_ACTIVITY_SIMPLE.equals(activity.getClass().getSimpleName()) || home == activity) {
             return;
         }
         home = activity;
