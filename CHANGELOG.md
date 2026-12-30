@@ -1,3 +1,9 @@
+## [1.5.3](https://github.com/catsmoker/anime-witcher-patches/compare/v1.5.2...v1.5.3) (2026-12-30)
+
+### 🐛 Bug Fixes
+
+* support Anime Witcher 1.5.2 and rewrite provider authorities ([ed53e85](https://github.com/catsmoker/anime-witcher-patches/commit/ed53e85f4b7347d77fbcb0e399e626246c0af1f8))
+
 ## Unreleased
 
 ## [1.5.2](https://github.com/catsmoker/anime-witcher-patches/compare/v1.5.1...v1.5.2) (2026-12-05)
