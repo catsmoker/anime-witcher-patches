@@ -30,16 +30,16 @@ Anime Witcher 1.5.2 APK using [Morphe Desktop](https://github.com/MorpheApp/morp
 |---|---|---|
 | AMOLED black theme | On | Pure black dark theme backgrounds (window, toolbars, cards, dialogs) for OLED/AMOLED screens; light appearance unchanged. |
 | Android TV support and D-pad navigation | Off | Manifest TV/Fire TV declarations, leanback launcher entry, focusable content rows and D-pad focus handling. |
-| Disable original ads | On | Stops the stock ad loaders and AppLovin initialization. Leaves the optional Start.io banner alone. |
+| Disable original ads | On | Stops the stock ad loaders and AppLovin initialization. Leaves the optional home banner alone. |
 | Disable VPN detection and alerts | On | Removes VPN/DNS detection and the VPN alert dialogs. |
 | Play with external player | On | Episodes open in a system player chooser (VLC, MX Player, …); manga chapters open in a built-in reader. |
 | Rebranding | On | Renames the app to *Anime Witcher +*, changes the package id to `app.catsmoker.anime.witcher`, badges the icon with a red +, updates Telegram links and the About credit. |
 | Remove startup popup | On | Removes the update/changelog and appearance popups shown at startup. |
-| Start.io banner ads | On | Adds a Start.io banner below the phone Home screen. Never shown during playback. |
+| Home banner ads | On | Adds a banner below the phone Home screen. Never shown during playback. |
 
 Simple Mode uses the defaults. In Expert Mode:
 
-- deselect **Start.io banner ads** to exclude the SDK and its Home banner without
+- deselect **Home banner ads** to exclude the banner extension without
   re-enabling the stock ads;
 - **Rebranding** exposes three options: *Telegram handle* (default `CATSM0KER`),
   *About credit* (default `Patched by Catsmoker`) and *Keep Google sign-in button*
@@ -49,9 +49,9 @@ Manga chapters open in a built-in reader (chapter pages in a full-screen WebView
 instead of prompting for the external **AW Player** app, so the "install AW Player"
 dialog no longer appears. Episodes still open in a system player chooser.
 
-Packaging note: the TV runtime (`extensions/extension.mpe`) and the Start.io SDK
-(`extensions/startio.mpe`) live in separate extension DEX files, so deselecting a patch
-leaves its code out of the patched APK.
+Packaging note: the TV runtime (`extensions/extension.mpe`) and the banner runtime
+live in separate extension DEX files, so deselecting a patch leaves its code out of the
+patched APK.
 
 ## Google sign-in
 
@@ -72,21 +72,6 @@ the *Keep Google sign-in button* option:
 
 Without project access, use email/password or guest mode.
 
-## Start.io banner
-
-The banner uses Start.io app ID `211563172` with test ads off (production mode) and shows
-only on the phone Home screen. The ID is set in
-`extensions/startio/src/main/java/com/anime/witcher/startio/HomeBanner.java`.
-
-The app must be approved in the Start.io dashboard for the banner to fill; an unapproved or
-paused app simply logs `Start.io banner unavailable` and leaves the slot hidden. The SDK's
-built-in disclosure and consent screen remains available
-([Start.io privacy policy](https://www.start.io/policy/privacy-policy/)).
-
-Start.io also requires an `app-ads.txt` file on the developer website, published at
-`https://<your-domain>/app-ads.txt`. A ready copy lives in the repository root
-(`app-ads.txt`, first line `start.io, 179839393, DIRECT`).
-
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
@@ -105,11 +90,11 @@ Start.io also requires an `app-ads.txt` file on the developer website, published
 | [AMOLED black theme](#amoled-black-theme) | Sets the dark theme backgrounds (window, toolbars, cards, dialogs) to pure black (#000000) so OLED and AMOLED screens turn those pixels off and battery is saved. Light appearance is unchanged. Original APK: https://www.animewitcher.com/ |  |
 | [Android TV support and D-pad navigation](#android-tv-support-and-d-pad-navigation) | Adds full Android TV / Fire TV support: manifest declarations, TV launcher entry and D-pad remote navigation (focusable content rows, focus out of the top bar, dialog focus). Original APK: https://www.animewitcher.com/ |  |
 | [Disable VPN detection and alerts](#disable-vpn-detection-and-alerts) | Removes VPN/DNS detection and the VPN alert dialogs. Original APK: https://www.animewitcher.com/ |  |
-| [Disable original ads](#disable-original-ads) | Stops the stock ad loaders and AppLovin initialization. Does not affect the optional Start.io test banner. |  |
+| [Disable original ads](#disable-original-ads) | Stops the stock ad loaders and AppLovin initialization. Does not affect the optional home banner. |  |
+| [Home banner ads](#home-banner-ads) | Adds a banner below the phone home screen. Banners never appear during playback. |  |
 | [Play with external player](#play-with-external-player) | Opens episodes in a system intent chooser (VLC, MX Player, etc.) and reads manga chapters in a built-in reader instead of requiring the AW Player app. Original APK: https://www.animewitcher.com/ |  |
 | [Rebranding](#rebranding) | Renames the app to Anime Witcher +, changes its package ID, badges the icon, and updates the Telegram links and About credit. | • Telegram handle<br>• Keep Google sign-in button<br>• About credit |
 | [Remove startup popup](#remove-startup-popup) | Removes the update/changelog and appearance popups that appear when the app starts. Original APK: https://www.animewitcher.com/ |  |
-| [Start.io banner ads](#start-io-banner-ads) | Adds a Start.io banner below the phone home screen. Banners never appear during playback. |  |
 
 </details>
 

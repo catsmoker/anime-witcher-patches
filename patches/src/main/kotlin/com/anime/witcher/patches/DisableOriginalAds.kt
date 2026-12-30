@@ -10,7 +10,7 @@ import org.w3c.dom.Element
 @Suppress("unused")
 val disableOriginalAdsPatch = resourcePatch(
     name = "Disable original ads",
-    description = "Stops the stock ad loaders and AppLovin initialization. Does not affect the optional Start.io test banner.",
+    description = "Stops the stock ad loaders and AppLovin initialization. Does not affect the optional home banner.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_ANIME_WITCHER)
