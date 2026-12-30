@@ -84,7 +84,7 @@
     },
     {
       "name": "Disable original ads",
-      "description": "Stops the stock ad loaders and AppLovin initialization. Does not affect the optional home banner.",
+      "description": "Stops the stock ad loaders and AppLovin initialization. Does not affect the optional Start.io banner.",
       "default": true,
       "dependencies": [
         "BytecodePatch"
@@ -219,8 +219,8 @@
       "options": []
     },
     {
-      "name": "Home banner ads",
-      "description": "Adds a banner below the phone home screen. Banners never appear during playback.",
+      "name": "Start.io banner ads",
+      "description": "Adds a Start.io banner below the phone home screen. Banners never appear during playback.",
       "default": true,
       "dependencies": [
         "BytecodePatch"

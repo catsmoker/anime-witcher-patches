@@ -8,8 +8,8 @@ import org.w3c.dom.Element
 /** Adds an independently selectable Start.io banner to the phone home screen. */
 @Suppress("unused")
 val startIoBannerAdsPatch = resourcePatch(
-    name = "Home banner ads",
-    description = "Adds a banner below the phone home screen. Banners never appear during playback.",
+    name = "Start.io banner ads",
+    description = "Adds a Start.io banner below the phone home screen. Banners never appear during playback.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_ANIME_WITCHER)

@@ -175,11 +175,15 @@ public final class HomeBanner implements Application.ActivityLifecycleCallbacks 
     private FrameLayout getSlot(Activity activity) {
         if (slot != null) return slot;
         ViewGroup host = activity.findViewById(android.R.id.content);
-        if (host.getChildCount() != 1 || host.getWidth() < dp(activity, WIDTH_DP)) return null;
-        View content = host.getChildAt(0);
+        if (host == null) return null;
+        View content = host.getChildCount() > 0 ? host.getChildAt(0) : null;
+        if (content == null) return null;
+
         if (content instanceof LinearLayout && "witcher_banner_host".equals(content.getTag())) {
-            slot = (FrameLayout) ((LinearLayout) content).getChildAt(1);
-            return slot;
+            if (((LinearLayout) content).getChildCount() >= 2) {
+                slot = (FrameLayout) ((LinearLayout) content).getChildAt(1);
+                return slot;
+            }
         }
 
         LinearLayout column = new LinearLayout(activity);
@@ -187,7 +191,7 @@ public final class HomeBanner implements Application.ActivityLifecycleCallbacks 
         column.setOrientation(LinearLayout.VERTICAL);
         host.removeView(content);
         host.addView(column, new ViewGroup.LayoutParams(-1, -1));
-        column.addView(content, new LinearLayout.LayoutParams(-1, 0, 1));
+        column.addView(content, new LinearLayout.LayoutParams(-1, 0, 1f));
         slot = new FrameLayout(activity);
         TypedValue background = new TypedValue();
         if (activity.getTheme().resolveAttribute(android.R.attr.windowBackground, background, true)) {
