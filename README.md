@@ -1,7 +1,7 @@
 # Anime Witcher Morphe Patches
 
-Patches for **Anime Witcher** (`com.anime.witcher`) **v1.5.0**. Use a bundle that lists
-v1.5.0 as supported, or build from source.
+Patches for **Anime Witcher** (`com.anime.witcher`) **v1.5.2**. Use a bundle that lists
+v1.5.2 as supported, or build from source.
 
 > **Note:** Google sign-in cannot work in a re-signed build. The app's Firebase project only
 > accepts ID tokens for the publisher's own signing certificate (the auth endpoint answers
@@ -22,9 +22,9 @@ Or build locally (JDK 21, Android SDK, and a GitHub PAT with `read:packages` exp
 ```
 
 The `.mpp` file will be in `patches/build/libs/patches-*.mpp`. Apply it to the stock
-Anime Witcher 1.5.0 APK using [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop).
+Anime Witcher 1.5.2 APK using [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop).
 
-## Patches and defaults (Anime Witcher 1.5.0)
+## Patches and defaults (Anime Witcher 1.5.2)
 
 | Patch | Default | What it does |
 |---|---|---|
@@ -97,7 +97,7 @@ Start.io also requires an `app-ads.txt` file on the developer website, published
 
 **🎯 Supported versions:**
 
-| 1.5.0 |
+| 1.5.2 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
